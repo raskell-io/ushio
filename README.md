@@ -1,10 +1,10 @@
 <div align="center">
 
-<h1 align="center">
-  <img src=".github/static/ushio-icon.png" alt="ushio icon" width="96" />
-  <br>
-  Ushio
-</h1>
+<p align="center">
+  <a href="https://github.com/raskell-io/ushio/blob/main/docs/getting-started.md">
+    <img src=".github/assets/banner.png" alt="Ushio, traffic replay: Find out why a request was blocked." width="100%">
+  </a>
+</p>
 
 <p align="center">
   <em>Deterministic edge traffic replay.</em><br>
@@ -18,7 +18,7 @@
   <a href="https://github.com/raskell-io/ushio">
     <img alt="CLI" src="https://img.shields.io/badge/CLI-replay-f5a97f?style=for-the-badge">
   </a>
-  <a href="LICENSE">
+  <a href="#license">
     <img alt="License" src="https://img.shields.io/badge/License-MIT%20%7C%20Apache--2.0-c6a0f6?style=for-the-badge">
   </a>
 </p>
