@@ -15,7 +15,7 @@ The binary is at `target/release/ushio`.
 ### With cargo
 
 ```bash
-cargo install ushio
+cargo install --git https://github.com/raskell-io/ushio ushio
 ```
 
 ### Shell completions

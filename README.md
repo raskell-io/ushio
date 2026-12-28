@@ -46,7 +46,7 @@ It answers the questions operators dread:
 ## Quick start
 
 ```bash
-cargo install ushio
+cargo install --git https://github.com/raskell-io/ushio ushio
 ```
 
 ```bash
